@@ -2,6 +2,6 @@ import { defineConfig } from 'astro/config';
 
 export default defineConfig({
   site: 'https://kanywst.github.io',
-  base: '/whosaid',
+  base: '/verified-quotes',
   trailingSlash: 'always',
 });

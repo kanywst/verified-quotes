@@ -1,5 +1,5 @@
 {
-  "name": "whosaid",
+  "name": "verified-quotes",
   "version": "0.1.0",
   "description": "Quotes worth keeping, each traced to its source.",
   "scripts": {

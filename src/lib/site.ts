@@ -75,7 +75,7 @@ export function wikiquoteUrl(q: Quote) {
 
 export const t = {
   en: {
-    site: 'whosaid',
+    site: 'Verified Quotes',
     sep: ', ',
     tagline: 'Quotes worth keeping, each traced to its source.',
     nav: { quotes: 'Quotes', people: 'People', about: 'About' },
@@ -102,7 +102,7 @@ export const t = {
     home: 'Go to all quotes',
   },
   ja: {
-    site: 'whosaid',
+    site: 'Verified Quotes',
     sep: '、',
     tagline: '残しておきたい言葉を、出典まで確かめて。',
     nav: { quotes: '名言', people: '人物', about: 'このサイトについて' },

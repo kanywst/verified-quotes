@@ -19,7 +19,7 @@ import { load, ROOT } from './lib/data.mjs';
 const OUT = join(ROOT, 'public', 'portraits');
 const CACHE = join(ROOT, '.cache', 'portraits');
 const CREDITS = join(ROOT, 'data', 'portraits.json');
-const UA = 'whosaid-portraits/0.1 (https://github.com/kanywst/whosaid)';
+const UA = 'verified-quotes-portraits/0.1 (https://github.com/kanywst/verified-quotes)';
 const args = process.argv.slice(2);
 const FORCE = args.includes('--force');
 const ONLY = new Set(args.filter((a) => !a.startsWith('--')));

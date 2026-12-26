@@ -12,7 +12,7 @@ import { join } from 'node:path';
 import { load, ROOT } from './lib/data.mjs';
 
 const CACHE = join(ROOT, '.cache', 'wikiquote');
-const UA = 'whosaid-verify/0.1 (https://github.com/kanywst/whosaid)';
+const UA = 'verified-quotes-verify/0.1 (https://github.com/kanywst/verified-quotes)';
 const REFRESH = process.argv.includes('--refresh');
 const VERBOSE = process.argv.includes('--verbose');
 mkdirSync(CACHE, { recursive: true });

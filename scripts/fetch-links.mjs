@@ -5,7 +5,7 @@ import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { load, ROOT } from './lib/data.mjs';
 
-const UA = 'whosaid-links/0.1 (https://github.com/kanywst/whosaid)';
+const UA = 'verified-quotes-links/0.1 (https://github.com/kanywst/verified-quotes)';
 const { people } = load();
 const out = {};
 const list = [...people.values()];

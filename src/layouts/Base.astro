@@ -88,7 +88,7 @@ const og = new URL(image ?? asset('og.png'), Astro.site).href;
     <header class="masthead">
       <a class="wordmark" href={href(locale)} aria-label={s.site}>
         <img src={asset('logo.svg')} alt="" width="48" height="48" />
-        <span class="wordmark-en">whosaid</span>
+        <span class="wordmark-en">Verified Quotes</span>
       </a>
       <nav aria-label={locale === 'en' ? 'Main' : 'メイン'}>
         <a href={href(locale, 'people/')} aria-current={current === 'people' ? 'page' : undefined}>
@@ -107,7 +107,7 @@ const og = new URL(image ?? asset('og.png'), Astro.site).href;
     </main>
     <footer class="colophon">
       <p>{s.tagline}</p>
-      <a href="https://github.com/kanywst/whosaid">GitHub</a>
+      <a href="https://github.com/kanywst/verified-quotes">GitHub</a>
     </footer>
   </body>
 </html>

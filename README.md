@@ -1,12 +1,12 @@
 ![A raven holding a red quotation mark in its beak](public/logo.svg)
 
-# whosaid
+# Verified Quotes
 
-[![CI](https://github.com/kanywst/whosaid/actions/workflows/ci.yml/badge.svg)](https://github.com/kanywst/whosaid/actions/workflows/ci.yml)
+[![CI](https://github.com/kanywst/verified-quotes/actions/workflows/ci.yml/badge.svg)](https://github.com/kanywst/verified-quotes/actions/workflows/ci.yml)
 
 Quotes worth keeping, each traced to its source.
 
-<https://kanywst.github.io/whosaid/>
+<https://kanywst.github.io/verified-quotes/>
 
 Every quote has to appear on the speaker's English Wikiquote page, with a source, and not under Disputed or Misattributed. `npm run verify:quotes` checks all of them against the live pages, and a weekly workflow runs it again.
 
