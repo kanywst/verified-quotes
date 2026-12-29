@@ -1,6 +1,7 @@
 name: CI
 
 on:
+  workflow_dispatch:
   push:
     branches: [main]
   pull_request:
@@ -106,7 +107,7 @@ jobs:
           ./actionlint -color
 
   deploy:
-    if: github.event_name == 'push'
+    if: github.event_name != 'pull_request'
     needs: [lint, test, e2e, actions]
     runs-on: ubuntu-latest
     permissions:
