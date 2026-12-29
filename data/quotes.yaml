@@ -431,7 +431,7 @@ quotes:
       en: "One never notices what has been done; one can only see what remains to be done."
       ja: "人はやり終えたことには気づかない。目に入るのは、まだやり残していることだけだ。"
     source: { en: "Letter to her brother, 18 March 1894", ja: "兄への書簡、1894年3月18日" }
-    note: { en: "The English is Vincent Sheean’s translation in Ève Curie’s Madame Curie (1937). We have not been able to confirm the letter’s original wording.", ja: "英文は、エーヴ・キュリー『キュリー夫人伝』（1937年）のヴィンセント・シーアンによる英訳。手紙の原文は確認できていない。" }
+    note: { en: "Dated in Oxford Essential Quotations. The English is Vincent Sheean’s translation in Ève Curie’s Madame Curie (1937). We have not been able to confirm the letter’s original wording.", ja: "日付は Oxford Essential Quotations による。英文は、エーヴ・キュリー『キュリー夫人伝』（1937年）のヴィンセント・シーアンによる英訳。手紙の原文は確認できていない。" }
     check: "what remains to be done"
     topics: [work, persistence]
   - id: unexamined-life
@@ -539,7 +539,7 @@ quotes:
       en: "In three words, I can sum up everything I've learned about life. It goes on."
       ja: "人生について学んだことのすべてを三語でまとめられる。「それでも、続いていく」。"
     source: { en: "Quoted in Ray Josephs, “Robert Frost’s Secret”, This Week Magazine, 5 September 1954", ja: "レイ・ジョセフス「Robert Frost’s Secret」（『This Week Magazine』1954年9月5日）に引用" }
-    note: { en: "Josephs is the only witness.", ja: "この言葉を伝えているのはジョセフスだけである。" }
+    note: { en: "Wording and date as in the 1954 article, quoted by Quote Investigator (2018). The attribution rests on Josephs alone.", ja: "文言と日付は、Quote Investigator（2018年）が引く1954年の記事による。フロストの言葉だとする根拠は、ジョセフスの証言だけである。" }
     check: "it goes on"
     topics: [life, resilience]
   - id: seek-what-they-sought
@@ -558,7 +558,7 @@ quotes:
       ja: "続けなければならない、続けられない、続けよう。"
     original: { lang: fr, text: "il faut continuer, je vais continuer." }
     source: { en: "The Unnamable, closing words, 1958 (French original 1953)", ja: "『名づけえぬもの』結びの言葉、英語版1958年（フランス語原著1953年）" }
-    note: { en: "The 1953 French ending has no “I can’t go on”. Beckett added it in his own English version, and to the French text in 1971.", ja: "1953年のフランス語初版の結びに「続けられない」はない。ベケットが自ら英訳したときに加え、1971年にフランス語版にも入れた。" }
+    note: { en: "The 1953 French ending has no “I can’t go on”. Beckett added it in his own English version, and to the French text in 1971 (Dirk Van Hulle, “Translation and genetic criticism”, 2015).", ja: "1953年のフランス語初版の結びに「続けられない」はない。ベケットが自ら英訳したときに加え、1971年にフランス語版にも入れた（Dirk Van Hulle「Translation and genetic criticism」2015年）。" }
     topics: [persistence, life]
   - id: not-knowing-what-comes-next
     person: ursula-k-le-guin
