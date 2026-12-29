@@ -152,6 +152,26 @@ people:
     life: "1644–1694"
     wikipedia: Matsuo_Bashō
     wikiquote: Matsuo_Bashō
+  - slug: samuel-beckett
+    name: { en: Samuel Beckett, ja: サミュエル・ベケット }
+    field: literature
+    life: "1906–1989"
+    wikipedia: Samuel_Beckett
+    wikiquote: Samuel_Beckett
+  - slug: ursula-k-le-guin
+    name: { en: Ursula K. Le Guin, ja: アーシュラ・K・ル＝グウィン }
+    field: literature
+    life: "1929–2018"
+    wikipedia: Ursula_K._Le_Guin
+    wikiquote: Ursula_K._Le_Guin
+    focus: { x: 0.63, y: 0.28, zoom: 1.7 }
+  - slug: james-baldwin
+    name: { en: James Baldwin, ja: ジェイムズ・ボールドウィン }
+    field: literature
+    life: "1924–1987"
+    wikipedia: James_Baldwin
+    wikiquote: James_Baldwin
+    focus: { x: 0.52, y: 0.39, zoom: 1 }
   - slug: pablo-picasso
     name: { en: Pablo Picasso, ja: パブロ・ピカソ }
     field: art
@@ -270,6 +290,13 @@ people:
     life: "1938–"
     wikipedia: Donald_Knuth
     wikiquote: Donald_Knuth
+  - slug: fred-brooks
+    name: { en: Fred Brooks, ja: フレデリック・ブルックス }
+    field: technology
+    life: "1931–2022"
+    wikipedia: Fred_Brooks
+    wikiquote: Fred_Brooks
+    focus: { x: 0.49, y: 0.25, zoom: 2 }
   - slug: muhammad-ali
     name: { en: Muhammad Ali, ja: モハメド・アリ }
     field: sports
@@ -524,6 +551,29 @@ quotes:
     source: { en: "“Words by a Brushwood Gate”, farewell to Morikawa Kyoriku, 1693", ja: "「許六離別の詞（柴門の辞）」1693年" }
     check: "seek that which the ancients sought"
     topics: [craft, learning]
+  - id: ill-go-on
+    person: samuel-beckett
+    text:
+      en: "You must go on, I can't go on, I'll go on."
+      ja: "続けなければならない、続けられない、続けよう。"
+    original: { lang: fr, text: "il faut continuer, je vais continuer." }
+    source: { en: "The Unnamable, closing words, 1958 (French original 1953)", ja: "『名づけえぬもの』結びの言葉、英語版1958年（フランス語原著1953年）" }
+    note: { en: "The 1953 French ending has no “I can’t go on”. Beckett added it in his own English version, and to the French text in 1971.", ja: "1953年のフランス語初版の結びに「続けられない」はない。ベケットが自ら英訳したときに加え、1971年にフランス語版にも入れた。" }
+    topics: [persistence, life]
+  - id: not-knowing-what-comes-next
+    person: ursula-k-le-guin
+    text:
+      en: "The only thing that makes life possible is permanent, intolerable uncertainty: not knowing what comes next."
+      ja: "生きることを可能にしているのはただひとつ、永遠に続く、耐えがたい不確かさだ。次に何が来るかを知らない、ということだ。"
+    source: { en: "The Left Hand of Darkness, chapter 5, 1969", ja: "『闇の左手』第5章、1969年" }
+    topics: [life, future]
+  - id: until-it-is-faced
+    person: james-baldwin
+    text:
+      en: "Not everything that is faced can be changed; but nothing can be changed until it is faced."
+      ja: "向き合ったからといって、すべてを変えられるわけではない。だが、向き合わないかぎり、何ひとつ変えられない。"
+    source: { en: "“As Much Truth As One Can Bear”, The New York Times Book Review, 14 January 1962", ja: "「As Much Truth As One Can Bear」『ニューヨーク・タイムズ・ブック・レビュー』1962年1月14日" }
+    topics: [change, courage]
   - id: art-is-a-lie
     person: pablo-picasso
     text:
@@ -677,6 +727,14 @@ quotes:
     source: { en: "“Computer Programming as an Art”, Turing Award lecture, 1974", ja: "チューリング賞記念講演「芸術としてのコンピュータプログラミング」1974年" }
     check: "root of all evil"
     topics: [craft, focus]
+  - id: one-day-at-a-time
+    person: fred-brooks
+    text:
+      en: "How does a project get to be a year late? … One day at a time."
+      ja: "プロジェクトはどうやって一年も遅れるのか。……一日ずつ遅れるのだ。"
+    source: { en: "The Mythical Man-Month, 1975", ja: "『人月の神話』1975年" }
+    check: "one day at a time"
+    topics: [work, time]
   - id: float-like-a-butterfly
     person: muhammad-ali
     text:
