@@ -536,7 +536,7 @@ quotes:
   - id: it-goes-on
     person: robert-frost
     text:
-      en: "In three words I can sum up everything I've learned about life. It goes on."
+      en: "In three words, I can sum up everything I've learned about life. It goes on."
       ja: "人生について学んだことのすべてを三語でまとめられる。「それでも、続いていく」。"
     source: { en: "Quoted in Ray Josephs, “Robert Frost’s Secret”, This Week Magazine, 5 September 1954", ja: "レイ・ジョセフス「Robert Frost’s Secret」（『This Week Magazine』1954年9月5日）に引用" }
     note: { en: "Josephs is the only witness.", ja: "この言葉を伝えているのはジョセフスだけである。" }
