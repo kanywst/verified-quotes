@@ -403,8 +403,8 @@ quotes:
     text:
       en: "One never notices what has been done; one can only see what remains to be done."
       ja: "人はやり終えたことには気づかない。目に入るのは、まだやり残していることだけだ。"
-    original: { lang: fr, text: "On ne fait jamais attention à ce qui a été fait ; on ne voit que ce qui reste à faire." }
-    source: { en: "Letter to her brother, 1894", ja: "兄への書簡、1894年" }
+    source: { en: "Letter to her brother, 18 March 1894", ja: "兄への書簡、1894年3月18日" }
+    note: { en: "The English is Vincent Sheean’s translation in Ève Curie’s Madame Curie (1937). We have not been able to confirm the letter’s original wording.", ja: "英文は、エーヴ・キュリー『キュリー夫人伝』（1937年）のヴィンセント・シーアンによる英訳。手紙の原文は確認できていない。" }
     check: "what remains to be done"
     topics: [work, persistence]
   - id: unexamined-life
