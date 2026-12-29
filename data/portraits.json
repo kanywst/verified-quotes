@@ -132,6 +132,13 @@
     "license": "Public domain",
     "licenseUrl": null
   },
+  "fred-brooks": {
+    "file": "Fred_Brooks_(cropped_square).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fred_Brooks_(cropped_square).jpg",
+    "author": "Copyright owned by SD&M (www.sdm.de)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
   "friedrich-nietzsche": {
     "file": "Nietzsche187a.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg",
@@ -152,6 +159,13 @@
     "author": "Godfrey Kneller",
     "license": "Public domain",
     "licenseUrl": null
+  },
+  "james-baldwin": {
+    "file": "James_Baldwin_37_Allan_Warren_(cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:James_Baldwin_37_Allan_Warren_(cropped).jpg",
+    "author": "Allan warren",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "john-lennon": {
     "file": "John_Lennon_\"Walls_and_Bridges\"_1974_press_photo_2_(color)_(cropped).jpg",
@@ -307,6 +321,13 @@
     "license": "Public domain",
     "licenseUrl": null
   },
+  "samuel-beckett": {
+    "file": "Samuel_Beckett,_Pic,_1_(cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Samuel_Beckett,_Pic,_1_(cropped).jpg",
+    "author": "Roger Pic",
+    "license": "Public domain",
+    "licenseUrl": null
+  },
   "seneca": {
     "file": "Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg",
@@ -341,6 +362,13 @@
     "author": "Unknown author",
     "license": "Public domain",
     "licenseUrl": null
+  },
+  "ursula-k-le-guin": {
+    "file": "Ursula_Le_Guin_(3551195631)_-_Restoration.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ursula_Le_Guin_(3551195631)_-_Restoration.jpg",
+    "author": "Marian Wood Kolisch, Oregon State University Restored by Adam Cuerden",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
   "vincent-van-gogh": {
     "file": "Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg",
