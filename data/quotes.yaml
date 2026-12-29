@@ -430,8 +430,8 @@ quotes:
     text:
       en: "One never notices what has been done; one can only see what remains to be done."
       ja: "人はやり終えたことには気づかない。目に入るのは、まだやり残していることだけだ。"
-    source: { en: "Letter to her brother, 18 March 1894", ja: "兄への書簡、1894年3月18日" }
-    note: { en: "Dated in Oxford Essential Quotations. The English is Vincent Sheean’s translation in Ève Curie’s Madame Curie (1937). We have not been able to confirm the letter’s original wording.", ja: "日付は Oxford Essential Quotations による。英文は、エーヴ・キュリー『キュリー夫人伝』（1937年）のヴィンセント・シーアンによる英訳。手紙の原文は確認できていない。" }
+    source: { en: "Letter to her brother, 1894", ja: "兄への書簡、1894年" }
+    note: { en: "Oxford Essential Quotations dates the letter 18 March 1894. The English is Vincent Sheean’s translation in Ève Curie’s Madame Curie (1937). We have not been able to confirm the letter’s original wording.", ja: "Oxford Essential Quotations によれば、手紙の日付は1894年3月18日。英文は、エーヴ・キュリー『キュリー夫人伝』（1937年）のヴィンセント・シーアンによる英訳。手紙の原文は確認できていない。" }
     check: "what remains to be done"
     topics: [work, persistence]
   - id: unexamined-life
@@ -539,7 +539,7 @@ quotes:
       en: "In three words, I can sum up everything I've learned about life. It goes on."
       ja: "人生について学んだことのすべてを三語でまとめられる。「それでも、続いていく」。"
     source: { en: "Quoted in Ray Josephs, “Robert Frost’s Secret”, This Week Magazine, 5 September 1954", ja: "レイ・ジョセフス「Robert Frost’s Secret」（『This Week Magazine』1954年9月5日）に引用" }
-    note: { en: "Wording and date as in the 1954 article, quoted by Quote Investigator (2018). The attribution rests on Josephs alone.", ja: "文言と日付は、Quote Investigator（2018年）が引く1954年の記事による。フロストの言葉だとする根拠は、ジョセフスの証言だけである。" }
+    note: { en: "Wording and date as in the 1954 article, quoted by Quote Investigator (2018); Wikiquote cites a 1959 reprint and has a dash before “It goes on”. The attribution rests on Josephs alone.", ja: "文言と日付は、Quote Investigator（2018年）が引く1954年の記事による。Wikiquote は1959年の再録を出典とし、「It goes on」の前をダッシュにしている。フロストの言葉だとする根拠は、ジョセフスの証言だけである。" }
     check: "it goes on"
     topics: [life, resilience]
   - id: seek-what-they-sought
