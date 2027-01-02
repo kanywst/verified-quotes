@@ -1,4 +1,4 @@
-![A raven holding a red quotation mark in its beak](public/logo.svg)
+<img src="public/logo.svg" alt="A raven holding a red quotation mark in its beak" width="150" align="right">
 
 # Verified Quotes
 
